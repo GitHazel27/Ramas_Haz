@@ -61,5 +61,9 @@ public class ejercicio_Ramas extends JFrame {
 		JLabel lblNewLabel_1 = new JLabel("GUI con cambio");
 		lblNewLabel_1.setBounds(145, 141, 131, 13);
 		contentPane.add(lblNewLabel_1);
+		
+		JLabel lblNewLabel_2 = new JLabel("segundo cambio");
+		lblNewLabel_2.setBounds(274, 141, 74, 13);
+		contentPane.add(lblNewLabel_2);
 	}
 }
